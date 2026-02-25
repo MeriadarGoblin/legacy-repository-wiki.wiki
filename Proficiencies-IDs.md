@@ -7,7 +7,7 @@ The following is a list of proficiency IDs. How to apply:
 1.  [Skill Proficiency](https://github.com/MeriadarGoblin/legacy-repository/wiki/Proficiencies-IDs#skill-proficiency)
 2.  [Saving Throw Proficiency](<{{ GITHUB_REPO }}/wiki/Proficiencies-IDs#saving-throw-proficiency>)
 3.  [Armor Proficiency](<{{ GITHUB_REPO }}/wiki/Proficiencies-IDs#armor-proficiency>)
-4.  [Weapon Proficiency](<{{ GITHUB_REPO }}/wiki/Proficiencies-IDs#weapon-proficiency>)
+4.  [Weapon Proficiency](https://github.com/MeriadarGoblin/legacy-repository-wiki/wiki/Proficiencies-IDs#weapon-proficiency)
     1.  [Simple Weapons](<{{ GITHUB_REPO }}/wiki/Proficiencies-IDs#simple-weapons-individual>)
     2.  [Martial Weapons](<{{ GITHUB_REPO }}/wiki/Proficiencies-IDs#martial-weapons-individual>)
     3.  [Firearms](<{{ GITHUB_REPO }}/wiki/Proficiencies-IDs#firearm-proficiencies>)
